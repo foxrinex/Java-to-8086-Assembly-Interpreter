@@ -1,0 +1,161 @@
+// Sample1
+String sampleJava =
+            "import java.util.Scanner;\n" +
+            "public class Main {\n" +
+            "    public static void main(String[] args) {\n" +
+            "        Scanner sc = new Scanner(System.in);\n" +
+            "        System.out.print(\"Enter n: \");\n" +
+            "        int n = sc.nextInt();\n" +
+            "        int sum = 0;\n" +
+            "        for (int i = 1; i <= n; i++) {\n" +
+            "            sum = sum + i;\n" +
+            "        }\n" +
+            "        System.out.println();\n" +
+            "        System.out.print(\"Sum: \");\n" +
+            "        System.out.print(sum);\n" +
+            "        System.out.println();\n" +
+            "        int half = sum / 2;\n" +
+            "        int twiceHalf = half * 2;\n" +
+            "        if (twiceHalf == sum) {\n" +
+            "            System.out.print(\"Even sum\");\n" +
+            "        } else {\n" +
+            "            System.out.print(\"Odd sum\");\n" +
+            "        }\n" +
+            "    }\n" +
+            "}\n";
+
+// Sample2
+String sampleJava =
+            "import java.util.Scanner;\n" +
+            "public class Main {\n" +
+            "    public static void main(String[] args) {\n" +
+            "        Scanner sc = new Scanner(System.in);\n" +
+            "        System.out.print(\"Enter lowercase letter: \");\n" +
+            "        char ch = sc.next().charAt(0);\n" +
+            "        System.out.println();\n" +
+            "        int upper = ch - 32;\n" +
+            "        System.out.print(\"Uppercase: \");\n" +
+            "        System.out.print((char) upper);\n" +
+            "        System.out.println();\n" +
+            "        System.out.print(\"Enter count: \");\n" +
+            "        int count = sc.nextInt();\n" +
+            "        System.out.println();\n" +
+            "        while (count > 0) {\n" +
+            "            System.out.print(count);\n" +
+            "            System.out.print(' ');\n" +
+            "            count = count - 1;\n" +
+            "        }\n" +
+            "    }\n" +
+            "}\n";
+
+// Sample3
+
+String sampleJava =
+    "import java.util.Scanner;\n" +
+    "public class Main {\n" +
+    "    static int calcScore(int base, int bonus) {\n" +
+    "        int total = base + bonus;\n" +
+    "        int rem = total % 5;\n" +
+    "        if (rem == 0) {\n" +
+    "            return total;\n" +
+    "        } else {\n" +
+    "            int adjusted = total - rem;\n" +
+    "            return adjusted;\n" +
+    "        }\n" +
+    "    }\n" +
+    "    public static void main(String[] args) {\n" +
+    "        Scanner sc = new Scanner(System.in);\n" +
+    "        System.out.print(\"Enter char: \");\n" +
+    "        char ch = sc.next().charAt(0);\n" +
+    "        System.out.println();\n" +
+    "        int code = ch - 32;\n" +
+    "        System.out.print(\"Cast char: \");\n" +
+    "        System.out.println((char) code);\n" +
+    "        System.out.print(\"Enter n: \");\n" +
+    "        int n = sc.nextInt();\n" +
+    "        System.out.println();\n" +
+    "        int[] scores = new int[5];\n" +
+    "        char[] marks = new char[5];\n" +
+    "        int idx = 0;\n" +
+    "        for (int i = 0; i < 5; i++) {\n" +
+    "            if (i == 1) {\n" +
+    "                continue;\n" +
+    "            }\n" +
+    "            if (i == 4) {\n" +
+    "                break;\n" +
+    "            }\n" +
+    "            int val = calcScore(n, i);\n" +
+    "            scores[idx] = val;\n" +
+    "            marks[idx] = 'A';\n" +
+    "            idx = idx + 1;\n" +
+    "        }\n" +
+    "        int k = 0;\n" +
+    "        while (k < idx) {\n" +
+    "            int s = scores[k];\n" +
+    "            char m = marks[k];\n" +
+    "            System.out.print(s);\n" +
+    "            System.out.print(' ');\n" +
+    "            System.out.println(m);\n" +
+    "            k = k + 1;\n" +
+    "        }\n" +
+    "        int half = n / 2;\n" +
+    "        int twice = half * 2;\n" +
+    "        System.out.print(\"Twice half: \");\n" +
+    "        System.out.println(twice);\n" +
+    "    }\n" +
+    "}\n";
+
+    // Sample4
+
+     String sampleJava =
+    "import java.util.Scanner;\n" +
+    "public class Main {\n" +
+    "    static int stepScore(int val, int modBase) {\n" +
+    "        int rem = val % modBase;\n" +
+    "        if (rem == 0) {\n" +
+    "            int boosted = val + 5;\n" +
+    "            return boosted;\n" +
+    "        } else {\n" +
+    "            int trimmed = val - rem;\n" +
+    "            return trimmed;\n" +
+    "        }\n" +
+    "    }\n" +
+    "    public static void main(String[] args) {\n" +
+    "        Scanner sc = new Scanner(System.in);\n" +
+    "        System.out.print(\"Enter start num: \");\n" +
+    "        int start = sc.nextInt();\n" +
+    "        System.out.println();\n" +
+    "        System.out.print(\"Enter tag char: \");\n" +
+    "        char tag = sc.next().charAt(0);\n" +
+    "        System.out.println();\n" +
+    "        int[] outNums = new int[5];\n" +
+    "        char[] outTags = new char[5];\n" +
+    "        int count = 0;\n" +
+    "        for (int i = 0; i < 5; i++) {\n" +
+    "            if (i == 1) {\n" +
+    "                continue;\n" +
+    "            }\n" +
+    "            if (i == 4) {\n" +
+    "                break;\n" +
+    "            }\n" +
+    "            int cur = start + i;\n" +
+    "            int res = stepScore(cur, 3);\n" +
+    "            outNums[count] = res;\n" +
+    "            outTags[count] = tag;\n" +
+    "            count = count + 1;\n" +
+    "        }\n" +
+    "        int idx = 0;\n" +
+    "        while (idx < count) {\n" +
+    "            int numVal = outNums[idx];\n" +
+    "            char tagVal = outTags[idx];\n" +
+    "            System.out.print(numVal);\n" +
+    "            System.out.print(':');\n" +
+    "            System.out.println(tagVal);\n" +
+    "            idx = idx + 1;\n" +
+    "        }\n" +
+    "        int half = start / 2;\n" +
+    "        int dbl = half * 2;\n" +
+    "        System.out.print(\"Evened: \");\n" +
+    "        System.out.println(dbl);\n" +
+    "    }\n" +
+    "}\n";

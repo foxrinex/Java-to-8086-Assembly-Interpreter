@@ -227,7 +227,7 @@ echo Attempting to trigger Emulate in EMU8086...
 powershell -NoProfile -ExecutionPolicy Bypass -Command ^
   "Add-Type -AssemblyName System.Windows.Forms; " ^
   "Add-Type -AssemblyName UIAutomationClient; " ^
-  "Start-Sleep -Milliseconds 300; " ^
+  "Start-Sleep -Milliseconds 1000; " ^
   "$root = [System.Windows.Automation.AutomationElement]::RootElement; " ^
   "$cond = New-Object System.Windows.Automation.PropertyCondition([System.Windows.Automation.AutomationElement]::NameProperty, 'Emulate'); " ^
   "$btn = $root.FindFirst([System.Windows.Automation.TreeScope]::Descendants, $cond); " ^
